@@ -1,0 +1,546 @@
+{
+  "plans": [
+    {
+      "id": 1,
+      "name": "Dirt",
+      "ram": "2GB",
+      "cpu": "80%",
+      "storage": "8GB NVMe",
+      "price_monthly": 59,
+      "price_yearly": 590,
+      "price_lifetime": 1499,
+      "color": "#ff6b35",
+      "description": "Perfect for small servers with a few friends.",
+      "emoji": "\ud83e\udea8",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 2,
+      "name": "Wooden",
+      "ram": "4GB",
+      "cpu": "100%",
+      "storage": "10GB NVMe",
+      "price_monthly": 99,
+      "price_yearly": 990,
+      "price_lifetime": 2499,
+      "color": "#c8864e",
+      "description": "Great starter plan for growing communities.",
+      "emoji": "\ud83c\udf32",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 3,
+      "name": "Stone",
+      "ram": "6GB",
+      "cpu": "150%",
+      "storage": "15GB NVMe",
+      "price_monthly": 199,
+      "price_yearly": 1990,
+      "price_lifetime": 4999,
+      "color": "#94a3b8",
+      "description": "Ideal for modded servers up to 20 players.",
+      "emoji": "\ud83e\udea8",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 4,
+      "name": "Iron",
+      "ram": "8GB",
+      "cpu": "200%",
+      "storage": "20GB NVMe",
+      "price_monthly": 299,
+      "price_yearly": 2990,
+      "price_lifetime": 7499,
+      "color": "#7c9eb2",
+      "description": "Our most popular plan for SMP servers.",
+      "emoji": "\u2694\ufe0f",
+      "popular": true,
+      "sold_out": false
+    },
+    {
+      "id": 5,
+      "name": "Emerald",
+      "ram": "12GB",
+      "cpu": "250%",
+      "storage": "25GB NVMe",
+      "price_monthly": 399,
+      "price_yearly": 3990,
+      "price_lifetime": 9999,
+      "color": "#10b981",
+      "description": "Serious performance for large communities.",
+      "emoji": "\ud83d\udc8e",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 6,
+      "name": "Diamond",
+      "ram": "16GB",
+      "cpu": "300%",
+      "storage": "30GB NVMe",
+      "price_monthly": 499,
+      "price_yearly": 4990,
+      "price_lifetime": 12499,
+      "color": "#38bdf8",
+      "description": "High-end power for busy multiplayer worlds.",
+      "emoji": "\ud83d\udca0",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 7,
+      "name": "Netherite",
+      "ram": "20GB",
+      "cpu": "300%",
+      "storage": "40GB NVMe",
+      "price_monthly": 599,
+      "price_yearly": 5990,
+      "price_lifetime": 14999,
+      "color": "#8b5cf6",
+      "description": "Ultimate performance for large networks.",
+      "emoji": "\ud83d\udd2e",
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 8,
+      "name": "Titanium",
+      "ram": "32GB",
+      "cpu": "400%",
+      "storage": "50GB NVMe",
+      "price_monthly": 999,
+      "price_yearly": 9990,
+      "price_lifetime": 24999,
+      "color": "#f59e0b",
+      "description": "Unmatched power for massive server networks.",
+      "emoji": "\ud83d\udc51",
+      "popular": false,
+      "sold_out": false
+    }
+  ],
+  "vps_plans": [
+    {
+      "id": 1,
+      "name": "VPS Starter",
+      "cpu_cores": 1,
+      "ram": "1GB",
+      "storage": "20GB NVMe",
+      "bandwidth": "1TB",
+      "price_monthly": 149,
+      "price_yearly": 1490,
+      "color": "#06b6d4",
+      "description": "Entry-level VPS for dev environments and small apps.",
+      "emoji": "\ud83c\udf31",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "CentOS 9"
+      ],
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 2,
+      "name": "VPS Basic",
+      "cpu_cores": 2,
+      "ram": "2GB",
+      "storage": "40GB NVMe",
+      "bandwidth": "2TB",
+      "price_monthly": 299,
+      "price_yearly": 2990,
+      "color": "#3b82f6",
+      "description": "Reliable VPS for small business websites and apps.",
+      "emoji": "\ud83d\udcbb",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "Windows Server 2022"
+      ],
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 3,
+      "name": "VPS Pro",
+      "cpu_cores": 4,
+      "ram": "4GB",
+      "storage": "80GB NVMe",
+      "bandwidth": "4TB",
+      "price_monthly": 599,
+      "price_yearly": 5990,
+      "color": "#8b5cf6",
+      "description": "Professional VPS for production workloads.",
+      "emoji": "\ud83d\ude80",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "CentOS 9",
+        "Windows Server 2022"
+      ],
+      "popular": true,
+      "sold_out": false
+    },
+    {
+      "id": 4,
+      "name": "VPS Business",
+      "cpu_cores": 6,
+      "ram": "8GB",
+      "storage": "160GB NVMe",
+      "bandwidth": "8TB",
+      "price_monthly": 999,
+      "price_yearly": 9990,
+      "color": "#10b981",
+      "description": "Business-grade for high-traffic applications.",
+      "emoji": "\ud83c\udfe2",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "Windows Server 2022"
+      ],
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 5,
+      "name": "VPS Enterprise",
+      "cpu_cores": 8,
+      "ram": "16GB",
+      "storage": "320GB NVMe",
+      "bandwidth": "Unlimited",
+      "price_monthly": 1999,
+      "price_yearly": 19990,
+      "color": "#f59e0b",
+      "description": "Enterprise power for demanding workloads.",
+      "emoji": "\u26a1",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "CentOS 9",
+        "Windows Server 2022"
+      ],
+      "popular": false,
+      "sold_out": false
+    },
+    {
+      "id": 6,
+      "name": "VPS Titan",
+      "cpu_cores": 16,
+      "ram": "32GB",
+      "storage": "640GB NVMe",
+      "bandwidth": "Unlimited",
+      "price_monthly": 3999,
+      "price_yearly": 39990,
+      "color": "#ef4444",
+      "description": "Maximum performance dedicated VPS resources.",
+      "emoji": "\ud83d\udc51",
+      "os": [
+        "Ubuntu 22.04",
+        "Debian 12",
+        "Windows Server 2022"
+      ],
+      "popular": false,
+      "sold_out": false
+    }
+  ],
+  "stats": {
+    "servers": "500+",
+    "uptime": "99.9%",
+    "support": "24/7",
+    "gamers": "10,000+"
+  },
+  "site": {
+    "name": "StrengthCloud",
+    "discord": "https://discord.gg/strengthcloud",
+    "tagline": "Premium Minecraft Hosting"
+  },
+  "admin": {
+    "username": "admin",
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  },
+  "features": [
+    {
+      "icon": "\u26a1",
+      "title": "Instant Setup",
+      "desc": "Live within seconds of purchase."
+    },
+    {
+      "icon": "\ud83d\udcbe",
+      "title": "NVMe SSD",
+      "desc": "Ultra-fast zero-lag storage."
+    },
+    {
+      "icon": "\ud83d\udee1\ufe0f",
+      "title": "DDoS Protection",
+      "desc": "Enterprise-grade, always free."
+    },
+    {
+      "icon": "\ud83c\udfa7",
+      "title": "24/7 Support",
+      "desc": "Always here to help you."
+    },
+    {
+      "icon": "\ud83d\udd27",
+      "title": "1-Click Modpacks",
+      "desc": "Install any modpack instantly."
+    },
+    {
+      "icon": "\ud83d\uddc4\ufe0f",
+      "title": "Unlimited DBs",
+      "desc": "No MySQL database limits."
+    },
+    {
+      "icon": "\ud83d\udda5\ufe0f",
+      "title": "Control Panel",
+      "desc": "Manage from one dashboard."
+    },
+    {
+      "icon": "\ud83d\udce1",
+      "title": "99.9% Uptime",
+      "desc": "Guaranteed infrastructure."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How quickly is my server set up?",
+      "a": "Instantly after payment \u2014 Pterodactyl auto-provisions your server in seconds."
+    },
+    {
+      "q": "What Minecraft versions do you support?",
+      "a": "We support all versions from 1.8 to the latest, including Bedrock."
+    },
+    {
+      "q": "Is DDoS protection really free?",
+      "a": "Yes! All plans include enterprise-grade DDoS protection at no extra cost."
+    },
+    {
+      "q": "What payment methods do you accept?",
+      "a": "Razorpay (UPI, Cards, NetBanking, Wallets), UPI QR, and Bank Transfer."
+    },
+    {
+      "q": "Can I upgrade my plan later?",
+      "a": "Absolutely! You can upgrade anytime from your client panel."
+    },
+    {
+      "q": "Do you offer refunds?",
+      "a": "We offer a 3-day money-back guarantee on all plans."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Alex_MC",
+      "role": "Server Owner",
+      "stars": 5,
+      "text": "StrengthCloud is incredible! Lag-free with 50+ players."
+    },
+    {
+      "name": "CraftKing",
+      "role": "Modpack Dev",
+      "stars": 5,
+      "text": "Server went live instantly after payment. Amazing!"
+    },
+    {
+      "name": "PixelStudio",
+      "role": "Gaming Community",
+      "stars": 5,
+      "text": "Switched from another host \u2014 night and day difference."
+    },
+    {
+      "name": "BlockMaster99",
+      "role": "SMP Owner",
+      "stars": 4,
+      "text": "Great uptime and the control panel is super easy."
+    },
+    {
+      "name": "RedstoneWiz",
+      "role": "Technical Player",
+      "stars": 5,
+      "text": "DDoS protection saved our server multiple times."
+    },
+    {
+      "name": "BuilderPro",
+      "role": "Creative Server",
+      "stars": 5,
+      "text": "Affordable + premium performance. Real deal."
+    }
+  ],
+  "users": [
+    {
+      "id": 1773402169,
+      "username": "Black",
+      "email": "beltgamingblack@gmail.com",
+      "password": "3912aa2126fe106fc887dd4af1cf54d753add79be63dcba587fa2fad935fbb17",
+      "fname": "Black",
+      "lname": "gaming",
+      "active": true,
+      "role": "user",
+      "joined": "2026-03-13",
+      "orders": []
+    }
+  ],
+  "orders": [
+    {
+      "id": 1773402185,
+      "user_id": 1773402169,
+      "username": "Black",
+      "items": [
+        {
+          "billing": "monthly",
+          "name": "Wooden",
+          "plan_id": 2,
+          "type": "mc",
+          "plan": {
+            "id": 2,
+            "name": "Wooden",
+            "ram": "4GB",
+            "cpu": "100%",
+            "storage": "10GB NVMe",
+            "price_monthly": 99,
+            "price_yearly": 990,
+            "price_lifetime": 2499,
+            "color": "#c8864e",
+            "description": "Great starter plan for growing communities.",
+            "emoji": "\ud83c\udf32",
+            "popular": false,
+            "sold_out": false
+          },
+          "price": 99
+        }
+      ],
+      "total": 99,
+      "discount": 0,
+      "final": 99,
+      "coupon": "",
+      "status": "active",
+      "payment_method": "upi",
+      "utr_number": "sharma7679@fam",
+      "date": "2026-03-13 17:13",
+      "ptero_provisioned": true,
+      "ptero_user_id": 35,
+      "ptero_servers": [
+        {
+          "plan": "Wooden",
+          "server_id": null,
+          "identifier": null,
+          "error": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>zyphernode.fun | 504: Gateway time-out</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Gateway time-out</span>\n                <span class=\"code-label\">Error code 504</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-03-13 11:44:16 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&#38;utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">New Delhi</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">panel.zyphernode.fun</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Host\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-red-error\">Error</span>\n  \n</div>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"w-240 lg:w-full mx-auto mb-8 lg:px-8\">\n            <div class=\"clearfix\">\n                <div class=\"w-1/2 md:w-full float-left pr-6 md:pb-10 md:pr-0 leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What happened?</h2>\n                    <p>The web server reported a gateway time-out error.</p>\n                </div>\n                <div class=\"w-1/2 md:w-full float-left leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What can I do?</h2>\n                    <p class=\"mb-6\">Please try again in a few minutes.</p>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300\">\n    <p class=\"text-13\">\n      <span class=\"cf-footer-item sm:block sm:mb-1\">Cloudflare Ray ID: <strong class=\"font-semibold\">9dbac8eadafe2141</strong></span>\n      <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      <span id=\"cf-footer-item-ip\" class=\"cf-footer-item hidden sm:block sm:mb-1\">\n        Your IP:\n        <button type=\"button\" id=\"cf-footer-ip-reveal\" class=\"cf-footer-ip-reveal-btn\">Click to reveal</button>\n        <span class=\"hidden\" id=\"cf-footer-ip\">117.253.53.107</span>\n        <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      </span>\n      <span class=\"cf-footer-item sm:block sm:mb-1\"><span>Performance &amp; security by</span> <a rel=\"noopener noreferrer\" href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&#38;utm_campaign=panel.zyphernode.fun\" id=\"brand_link\" target=\"_blank\">Cloudflare</a></span>\n      \n    </p>\n    <script>(function(){function d(){var b=a.getElementById(\"cf-footer-item-ip\"),c=a.getElementById(\"cf-footer-ip-reveal\");b&&\"classList\"in b&&(b.classList.remove(\"hidden\"),c.addEventListener(\"click\",function(){c.classList.add(\"hidden\");a.getElementById(\"cf-footer-ip\").classList.remove(\"hidden\")}))}var a=document;document.addEventListener&&a.addEventListener(\"DOMContentLoaded\",d)})();</script>\n  </div><!-- /.error-footer -->\n\n    </div>\n</div>\n</body>\n</html>",
+          "success": false
+        }
+      ],
+      "ptero_password": "SC@3fb7e7de40fd"
+    },
+    {
+      "id": 1773402656,
+      "user_id": 1773402169,
+      "username": "Black",
+      "items": [
+        {
+          "billing": "monthly",
+          "name": "Wooden",
+          "plan_id": 2,
+          "type": "mc",
+          "plan": {
+            "id": 2,
+            "name": "Wooden",
+            "ram": "4GB",
+            "cpu": "100%",
+            "storage": "10GB NVMe",
+            "price_monthly": 99,
+            "price_yearly": 990,
+            "price_lifetime": 2499,
+            "color": "#c8864e",
+            "description": "Great starter plan for growing communities.",
+            "emoji": "\ud83c\udf32",
+            "popular": false,
+            "sold_out": false
+          },
+          "price": 99
+        }
+      ],
+      "total": 99,
+      "discount": 0,
+      "final": 99,
+      "coupon": "",
+      "status": "active",
+      "payment_method": "upi",
+      "utr_number": "sharma7679@fam",
+      "date": "2026-03-13 17:20",
+      "ptero_provisioned": true,
+      "ptero_user_id": 35,
+      "ptero_servers": [
+        {
+          "plan": "Wooden",
+          "server_id": null,
+          "identifier": null,
+          "error": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>zyphernode.fun | 504: Gateway time-out</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">Gateway time-out</span>\n                <span class=\"code-label\">Error code 504</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-03-13 11:51:41 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&#38;utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">New Delhi</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&utm_campaign=panel.zyphernode.fun\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">panel.zyphernode.fun</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Host\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-red-error\">Error</span>\n  \n</div>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"w-240 lg:w-full mx-auto mb-8 lg:px-8\">\n            <div class=\"clearfix\">\n                <div class=\"w-1/2 md:w-full float-left pr-6 md:pb-10 md:pr-0 leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What happened?</h2>\n                    <p>The web server reported a gateway time-out error.</p>\n                </div>\n                <div class=\"w-1/2 md:w-full float-left leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What can I do?</h2>\n                    <p class=\"mb-6\">Please try again in a few minutes.</p>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300\">\n    <p class=\"text-13\">\n      <span class=\"cf-footer-item sm:block sm:mb-1\">Cloudflare Ray ID: <strong class=\"font-semibold\">9dbad3c2afb6bb2c</strong></span>\n      <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      <span id=\"cf-footer-item-ip\" class=\"cf-footer-item hidden sm:block sm:mb-1\">\n        Your IP:\n        <button type=\"button\" id=\"cf-footer-ip-reveal\" class=\"cf-footer-ip-reveal-btn\">Click to reveal</button>\n        <span class=\"hidden\" id=\"cf-footer-ip\">117.253.53.107</span>\n        <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      </span>\n      <span class=\"cf-footer-item sm:block sm:mb-1\"><span>Performance &amp; security by</span> <a rel=\"noopener noreferrer\" href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_504&#38;utm_campaign=panel.zyphernode.fun\" id=\"brand_link\" target=\"_blank\">Cloudflare</a></span>\n      \n    </p>\n    <script>(function(){function d(){var b=a.getElementById(\"cf-footer-item-ip\"),c=a.getElementById(\"cf-footer-ip-reveal\");b&&\"classList\"in b&&(b.classList.remove(\"hidden\"),c.addEventListener(\"click\",function(){c.classList.add(\"hidden\");a.getElementById(\"cf-footer-ip\").classList.remove(\"hidden\")}))}var a=document;document.addEventListener&&a.addEventListener(\"DOMContentLoaded\",d)})();</script>\n  </div><!-- /.error-footer -->\n\n    </div>\n</div>\n</body>\n</html>",
+          "success": false
+        }
+      ],
+      "ptero_password": "SC@3fb7e7de40fd"
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1773402147519,
+      "title": "Welcome!",
+      "message": "Enjoy 20% off with code LAUNCH20",
+      "type": "info",
+      "active": true
+    }
+  ],
+  "coupons": [
+    {
+      "code": "LAUNCH20",
+      "type": "percent",
+      "discount": 20,
+      "active": true
+    },
+    {
+      "code": "FLAT100",
+      "type": "flat",
+      "discount": 100,
+      "active": true
+    }
+  ],
+  "sale": {
+    "active": false,
+    "percent": 30,
+    "label": "MEGA SALE",
+    "subtitle": "Limited time offer!",
+    "expires": ""
+  },
+  "payment": {
+    "razorpay_key_id": "",
+    "razorpay_key_secret": "",
+    "upi_id": "sharma7679@fam",
+    "upi_name": "",
+    "upi_qr": "",
+    "bank_name": "",
+    "bank_holder": "",
+    "bank_account": "",
+    "bank_ifsc": "",
+    "currency": "INR",
+    "methods_enabled": [
+      "razorpay",
+      "upi",
+      "bank"
+    ]
+  },
+  "pterodactyl": {
+    "enabled": true,
+    "panel_url": "https://panel.zyphernode.fun",
+    "api_key": "ptla_KGt2oMtF1gwO1QczF4aTjUfLTPobAUQuuKJJBc6Wyhj",
+    "location_id": 1,
+    "egg_id": 1,
+    "docker_image": "ghcr.io/pterodactyl/yolks:java_17",
+    "startup": "java -Xms128M -XX:MaxRAMPercentage=95.0 -jar {{SERVER_JARFILE}}",
+    "default_variables": {
+      "SERVER_JARFILE": "server.jar",
+      "MINECRAFT_VERSION": "latest",
+      "BUILD_TYPE": "recommended",
+      "MC_VERSION": "latest"
+    },
+    "nest_id": 1
+  }
+}
